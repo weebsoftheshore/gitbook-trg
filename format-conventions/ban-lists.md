@@ -8,12 +8,13 @@ This page will contain all lists of cards banned across the various formats. Kee
 
 Standard Constructed (All variants, including Online and team Standard. Limited formats are excluded)
 
-* Baby Gray Slime
+* Baby Green Slime
 * Carpsong Coda
 * Corhazi Outlook
 * Crystal of Empowerment
 * Dissonant Fractal
 * Erupting Rhapsody
+* Grim Pastiche
 * Icebound Slam
 * Lost in Thought
 * Sword of Avarice

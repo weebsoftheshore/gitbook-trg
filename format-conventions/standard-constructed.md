@@ -21,7 +21,7 @@ _Dawn of Ashes Starter Decks and Prelude Starter Kit_
 
 _Fractured Crown and Fractured Crown: Armaments_
 
-_Supporter Packs 1, 2, 3_
+_Supporter Packs 1, 2, 3, 4_
 
 _Alchemical Revolution_
 
@@ -53,7 +53,7 @@ _Phantom Monarchs_
 
 _Phantom Monarchs EVP_
 
-_Phantom Monarchs: Looking Glass Sighs_
+_Phantom Monarchs: Looking Glass Sights_
 
 _Re:Collection Brilliant Vestige_
 

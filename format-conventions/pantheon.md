@@ -54,7 +54,7 @@ _Phantom Monarchs_
 
 _Phantom Monarchs EVP_
 
-_Phantom Monarchs: Looking Glass Sighs_
+_Phantom Monarchs: Looking Glass Sights_
 
 _Re:Collection Brilliant Vestige_
 

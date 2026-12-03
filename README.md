@@ -17,6 +17,17 @@ If you would like to see the exact changes to any version of the rulebook, pleas
 
 
 
+December 2nd, 2026
+
+* Added [sideboarding](tournament-mechanics/sideboarding.md) time limit to match IPG
+  * A standard of a 3-minute limit for sideboarding procedures has been added. Taking more than this amount of time to sideboard is penalizable under Slow Play in sanctioned events.
+  * Consolidated sections on[ draws and concessions](tournament-mechanics/intentional-draws-and-concessions.md) within Tournament Mechanics
+* Various bugfixes
+  * Fixed incorrect card listed on Banlist
+  * Fixed legality product lists
+
+
+
 October 16th, 2026
 
 * DTR Alter Release
@@ -127,7 +138,7 @@ May 12, 2026
 * Abyssal Heaven Release Update!
   * [Double-faced cards](tournament-mechanics/double-faced-cards.md) has a section regarding tournament guidelines
   * Legal product lists have been updated
-* Added section detailing philosophy and [guidelines on concessions and intentional draws](player-communication/concession-and-intentional-draws.md) (IDs)
+* Added section detailing philosophy and [guidelines on concessions and intentional draws](/broken/pages/SPGAqtSNngP4nOuWTuAp) (IDs)
 * Slight addition to deck check guidelines as a suggested action.
 * Other minor, indescript fixes
 

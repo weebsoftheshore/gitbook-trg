@@ -14,6 +14,6 @@ Players may only sideboard cards to and from their main decks and material decks
 E.g., In a match starting with a record of 1-0 for Player A before the first game is played, both players must still play a first game before sideboarding.
 {% endhint %}
 
-Sideboarding is considered concluded after both players have presented a sufficiently shuffled deck to their opponent for a final shuffle/cut. Players may not continue sideboarding or change their sideboarding decisions after a shuffled deck is presented to an opponent.
+Sideboarding is considered concluded after both players have presented a sufficiently shuffled deck to their opponent for a final shuffle/cut. Players may not continue sideboarding or change their sideboarding decisions after a shuffled deck is presented to an opponent. Players have up to 3 minutes to conclude sideboarding procedures before starting a game. Failure to sideboard within the 3 minutes is penalizable under the [IPG](https://ipg.gatcg.com).
 
 <br>

@@ -39,7 +39,6 @@
   * [Triggers](player-communication/triggers.md)
   * [Play Area and Game Layout](player-communication/play-area-and-game-layout.md)
   * [Changing Decisions](player-communication/changing-decisions.md)
-  * [Concession and Intentional Draws](player-communication/concession-and-intentional-draws.md)
   * [Prize Splits](player-communication/prize-splits.md)
   * [Judge Call Ettiquette](player-communication/judge-call-ettiquette.md)
 * [Tournament Proceedings](tournament-proceedings/README.md)
