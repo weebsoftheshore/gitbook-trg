@@ -17,6 +17,16 @@ If you would like to see the exact changes to any version of the rulebook, pleas
 
 
 
+December 10th, 2026
+
+* CBL Update.
+  * Product legality updated. Cards for .asphodel/cantabile will be legal for tournament play on Friday, December 11th, 2026.
+    * Reorganized product legality for clarity
+  * Banlist updated
+  * Sideboarding rules for the Song Deck updated
+
+
+
 December 2nd, 2026
 
 * Added [sideboarding](tournament-mechanics/sideboarding.md) time limit to match IPG

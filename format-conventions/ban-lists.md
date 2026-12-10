@@ -10,6 +10,7 @@ Standard Constructed (All variants, including Online and team Standard. Limited 
 
 * Baby Green Slime
 * Carpsong Coda
+* Chalice of Blood
 * Corhazi Outlook
 * Crystal of Empowerment
 * Dissonant Fractal
@@ -25,7 +26,8 @@ Standard Constructed (All variants, including Online and team Standard. Limited 
 
 #### Standard Season Bans
 
-* **PRD Season**: Baleful Oblation, Fabled Azurite Fatestone/Seiryuu, and Spirit Blade: Ascension
+* ~~**PRD Season**: Baleful Oblation, Fabled Azurite Fatestone/Seiryuu, and Spirit Blade: Ascension~~
+* **CBL Season:** Burst Asunder, Abnegation, Mend Flesh
 
 
 
